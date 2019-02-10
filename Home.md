@@ -1,7 +1,7 @@
 # Lab2-Robot Build
 ## By: Nicholas Henry
 ## Summary
-The purpose of this lab was to first acquire a fine understanding of the tinning and soldering processes. Next, the goal of the lab was to build a fully functioning robotic motor vehicle. 
+The purpose of this lab was to first acquire a fine understanding of the tinning and soldering processes. Next, the goal of the lab was to build a fully functioning robotic motor vehicle by using the parts that were left for use in the BAE305 lab room.  
 
 ## Materials
 

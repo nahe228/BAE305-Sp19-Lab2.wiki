@@ -1,13 +1,14 @@
 # Lab2-Robot Build
 ## By: Nicholas Henry
-### Summary
+## Summary
 
-### Materials
+## Materials
 
-### Assembly Procedures
+## Assembly Procedures
 
-### Test Procedure
+## Test Procedure
 
-### Test Results
+## Test Results
+Upon the completion of building the robotic car, it was discovered that the driver wheel was running in the reverse direction. This was not due to inaccurate circuit assembly, but instead, the mechanism designed into the driver wheel was for the reverse direction. In order to fix this issue, the red and black motor-driver cords where switched in location. This resulted in the correct direct of vehicle displacement. Furthermore, the sensors were placed facing up instead of down, so these were not used to ensure linear motion for the vehicle.
 
-### Discussion
+## Discussion

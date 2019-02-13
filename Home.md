@@ -10,7 +10,6 @@ The first materials that were used for the lab were tin and iron during the sold
 # Step 1
 The lab began by conducting a tinning and soldering procedure. To do this, the soldering iron needed to first be turned on and heated. After this, the soldering iron was hot and began to melt the solder onto the circuit board. The goal of this part of the lab was to successfully solder three pieces of metal to three consecutive places on a circuit board. 
 
-TOMORROW IS SARAHS BIRTHDAY
 
 #Step 2
 To begin the assembly process, the wheels and motors were assembled. First, both of the rear motor mounts needed to be attached to the motors. This is done by sliding each of the mounts over the motor wires and then twisting the mount counter clockwise until it snaps in place. The front mounts also need to be added to the protruding eyelets on the front of the motors. The next step is to attach the motors to the motor chassis. Each motor needs to be attached to each respective horizontal slot on the sides of the chassis. Furthermore, it is important to make sure that the wires are facing the center of the chassis, while the motor edges are securely mounted.
@@ -19,6 +18,7 @@ To begin the assembly process, the wheels and motors were assembled. First, both
 
 
 ## Test Procedure
+The test procedure first included the soldering process described in step 1 of the procedure assembly. In this, the strips of metal were soldered to the circuit board in three consecutive locations on the board. For the test procedure of the remote car, the Arduino was set up with the car. 
 
 ## Test Results
 Upon the completion of building the robotic car, it was discovered that the driver wheel was running in the reverse direction. This was not due to inaccurate circuit assembly, but instead, the mechanism designed into the driver wheel was for the reverse direction. In order to fix this issue, the red and black motor-driver cords where switched in location. This resulted in the correct direct of vehicle displacement. Furthermore, the sensors were placed facing up instead of down, so these were not used to ensure linear motion for the vehicle.

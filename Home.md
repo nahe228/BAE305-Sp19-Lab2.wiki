@@ -31,7 +31,8 @@ After the routing process was complete, the top chassis needed to be attached to
 ![](https://github.com/nahe228/BAE305-Sp19-Lab2/blob/master/Redbot_Kit-69.jpg)
 
 ### Step 5
-The vehicle needs to powered, so this step includes adding a voltage sources for the car. The power for the car was supplied by four AA batteries. These batteries were placed into the battery holder and slid in between the two chassis plates. A battery clip was then placed on top of the battery holder to keep all of the batteries in place. 
+The vehicle needs to powered, so this step includes adding a voltage sources for the car. The power for the car was supplied by four AA batteries. These batteries were placed into the battery holder and slid in between the two chassis plates. A battery clip was then placed on top of the battery holder to keep all of the batteries in place. The base of the vehicle should look like the following picture after the batteries are installed:
+
 
 ### Step 6
 

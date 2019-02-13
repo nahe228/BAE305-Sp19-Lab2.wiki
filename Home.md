@@ -38,8 +38,8 @@ The vehicle needs to powered, so this step includes adding a voltage sources for
 The last part of the process included the full assembly of the circuit. First, the power supply stick was placed onto the breadboard, and following that, the TB6612 h-bridge was placed onto the mini breadboard. The paper was removed and placed on the breadboard. To finish the design, the follow connections were made to install the Arduino:
 ![](https://github.com/nahe228/BAE305-Sp19-Lab2/blob/master/Screen%20Shot%202019-02-13%20at%204.57.00%20PM.png)
 
-Upon the conclusion of the assembly, the robot looked like the following two pictures:
-
+Upon the conclusion of the assembly, the robot looked like the following picture:
+![](https://github.com/nahe228/BAE305-Sp19-Lab2/blob/master/IMG_0401.JPG)
 
 ## Test Procedure
 The test procedure first included the soldering process described in step 1 of the procedure assembly. In this, the strips of metal were soldered to the circuit board in three consecutive locations on the board. For the test procedure of the remote car, the Arduino was set up with the car, and the car was turned on. During the procedure, the movement of the car and the use of the lasers were to be analyzed by running the car. 

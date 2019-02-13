@@ -4,6 +4,7 @@
 The purpose of this lab was to first acquire a fine understanding of the tinning and soldering processes. Next, the goal of the lab was to build a fully functioning robotic motor vehicle by using the parts that were left for use in the BAE305 lab room.  
 
 ## Materials
+The first materials that were used for the lab were tin and iron during the soldering. For the construction of the car, the materials included the chassis plate, four side struts, multiple circuit cables, two sensors, two line follower mounts, 3 line follower boards, connecting wires, an Arduino, and two bread boards. 
 
 ## Assembly Procedures
 

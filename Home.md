@@ -28,6 +28,10 @@ The next step in the assembly process included the finishing of the chassis. Thi
 ![](https://github.com/nahe228/BAE305-Sp19-Lab2/blob/master/Screen%20Shot%202019-02-13%20at%201.41.10%20PM.png)
 
 After the routing process was complete, the top chassis needed to be attached to the bottom chassis by carefully snapping each respective strut into the correct slot on the chassis. After the top chassis is in place, the following car should be assembled:
+![](https://github.com/nahe228/BAE305-Sp19-Lab2/blob/master/Redbot_Kit-69.jpg)
+
+### Step 5
+
 
 
 

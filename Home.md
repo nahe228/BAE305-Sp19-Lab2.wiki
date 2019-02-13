@@ -21,6 +21,12 @@ The second part of the construction process to complete was the building of the 
 ![](https://github.com/nahe228/BAE305-Sp19-Lab2/blob/master/Screen%20Shot%202019-02-13%20at%201.26.55%20PM.png)
 
 To conclude this step, snap the follower mount onto the rectangular slot on the front of the chassis and ensure that the cables are going through the hole in the bottom plate. The following picture depicts what the car should look like at this point in the building process:
+![](https://github.com/nahe228/BAE305-Sp19-Lab2/blob/master/Redbot_Kit_Brian_Revisions-07.jpg)
+
+### Step 4
+The next step in the assembly process included the finishing of the chassis. This began by snapping the nub caster into the back of the bottom chassis plate. Next, the four side struts were placed into the four corresponding slots on each corner of the chassis. After this, the cables that were already attached on the chassis needed to be routed. The following table lists the different orientations that the cables were to be routed:
+
+
 
 
 

@@ -14,6 +14,8 @@ The lab began by conducting a tinning and soldering procedure. To do this, the s
 ### Step 2
 To begin the assembly process, the wheels and motors were assembled. First, both of the rear motor mounts needed to be attached to the motors. This is done by sliding each of the mounts over the motor wires and then twisting the mount counter clockwise until it snaps in place. The front mounts also need to be added to the protruding eyelets on the front of the motors. The next step is to attach the motors to the motor chassis. Each motor needs to be attached to each respective horizontal slot on the sides of the chassis. Furthermore, it is important to make sure that the wires are facing the center of the chassis, while the motor edges are securely mounted.
 
+![](https://github.com/nahe228/BAE305-Sp19-Lab2/blob/master/Redbot_Kit_Brian_Revisions-08.jpg)
+
 ### Step 3
 The second part of the construction process to complete was the building of the line follower. First, the three line follower boards needed to be attached to the line follower mount in a way that make the sensors away from the clip. Next, the line follower place mount was added to the line follower mount. 
 

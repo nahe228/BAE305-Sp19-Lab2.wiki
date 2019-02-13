@@ -31,7 +31,7 @@ After the routing process was complete, the top chassis needed to be attached to
 ![](https://github.com/nahe228/BAE305-Sp19-Lab2/blob/master/Redbot_Kit-69.jpg)
 
 ### Step 5
-
+The vehicle needs to powered, so this step includes adding a voltage sources for the car. 
 
 
 

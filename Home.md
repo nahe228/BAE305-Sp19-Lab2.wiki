@@ -18,6 +18,10 @@ To begin the assembly process, the wheels and motors were assembled. First, both
 
 ### Step 3
 The second part of the construction process to complete was the building of the line follower. First, the three line follower boards needed to be attached to the line follower mount in a way that make the sensors away from the clip. Next, the line follower place mount was added to the line follower mount. A three wire jumper cable was added to the mount once the mount was fully built, and the following orientations were followed during the process:
+![](https://github.com/nahe228/BAE305-Sp19-Lab2/blob/master/Screen%20Shot%202019-02-13%20at%201.26.55%20PM.png)
+
+To conclude this step, snap the follower mount onto the rectangular slot on the front of the chassis and ensure that the cables are going through the hole in the bottom plate. The following picture depicts what the car should look like at this point in the building process:
+
 
 
 ## Test Procedure

@@ -7,14 +7,14 @@ The purpose of this lab was to first acquire a fine understanding of the tinning
 The first materials that were used for the lab were tin and iron during the soldering. For the construction of the car, the materials included the chassis plate, four side struts, multiple circuit cables, two sensors, two line follower mounts, 3 line follower boards, connecting wires, an Arduino, and two bread boards. 
 
 ## Assembly Procedures
-# Step 1
+### Step 1
 The lab began by conducting a tinning and soldering procedure. To do this, the soldering iron needed to first be turned on and heated. After this, the soldering iron was hot and began to melt the solder onto the circuit board. The goal of this part of the lab was to successfully solder three pieces of metal to three consecutive places on a circuit board. 
 
 
-# Step 2
+### Step 2
 To begin the assembly process, the wheels and motors were assembled. First, both of the rear motor mounts needed to be attached to the motors. This is done by sliding each of the mounts over the motor wires and then twisting the mount counter clockwise until it snaps in place. The front mounts also need to be added to the protruding eyelets on the front of the motors. The next step is to attach the motors to the motor chassis. Each motor needs to be attached to each respective horizontal slot on the sides of the chassis. Furthermore, it is important to make sure that the wires are facing the center of the chassis, while the motor edges are securely mounted.
 
-# Step 3
+### Step 3
 
 
 ## Test Procedure

@@ -8,7 +8,7 @@ The first materials that were used for the lab were tin and iron during the sold
 
 ## Assembly Procedures
 # Step 1
-The lab began by conducting a tinning and soldering procedure. To do this, the tinning 
+The lab began by conducting a tinning and soldering procedure. To do this, the soldering iron needed to first be turned on and heated. After this, the soldering iron was hot and began to melt the solder onto the circuit board. The goal of this part of the lab was to successfully solder three pieces of metal to three consecutive places on a circuit board. 
 
 TOMORROW IS SARAHS BIRTHDAY
 

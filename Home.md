@@ -36,10 +36,10 @@ The vehicle needs to powered, so this step includes adding a voltage sources for
 
 
 ## Test Procedure
-The test procedure first included the soldering process described in step 1 of the procedure assembly. In this, the strips of metal were soldered to the circuit board in three consecutive locations on the board. For the test procedure of the remote car, the Arduino was set up with the car, and the car was turned on. During the procedure, the movement of the car and the use of the lasers were to be analyzed since 
+The test procedure first included the soldering process described in step 1 of the procedure assembly. In this, the strips of metal were soldered to the circuit board in three consecutive locations on the board. For the test procedure of the remote car, the Arduino was set up with the car, and the car was turned on. During the procedure, the movement of the car and the use of the lasers were to be analyzed by running the car. 
 
 ## Test Results
 Upon the completion of building the robotic car, it was discovered that the driver wheel was running in the reverse direction. This was not due to inaccurate circuit assembly, but instead, the mechanism designed into the driver wheel was for the reverse direction. In order to fix this issue, the red and black motor-driver cords where switched in location. This resulted in the correct direct of vehicle displacement. Furthermore, the sensors were placed facing up instead of down, so these were not used to ensure linear motion for the vehicle. This was due to the fact that the car set used was old and the lasers were already installed. 
 
 ## Discussion
-When building the robotic car, the process was not extensively difficult. This lab mainly focused on the ability to analyze and follow directions in a detailed manner. 
+When building the robotic car, the process was not extensively difficult. This lab mainly focused on the ability to analyze and follow directions in a detailed manner. The laser orientation was inverted for the driver wheel upon testing the car, but once the wires were switched, the car ran well. If the car would not have already had the lasers partially installed, the testing and verification that the laser system worked would have been conducted and verified. 
